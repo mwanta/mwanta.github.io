@@ -4,7 +4,7 @@
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Meredith Wanta Portfolio</title>
-  <meta name="description" content="Meredith Wanta: CS & Behavioral Neuroscience student at Northeastern building software for science and health. Seeking co-ops for January – June 2027.">
+  <meta name="description" content="Meredith Wanta: CS & Behavioral Neuroscience student at Northeastern building software for science and health. Seeking co-ops for July – December 2027.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Meredith Wanta — Portfolio">
   <meta property="og:description" content="Software for science and health, with a focus on machine learning and neuroscience.">
@@ -58,8 +58,8 @@
       <h2 class="section-label">About</h2>
       <div class="about-body">
         <p>I'm Meredith, a third-year student at Northeastern University studying <strong>Computer Science and Behavioral Neuroscience</strong> with a minor in <strong>Mathematics</strong>. Through the PlusOne program, I'm also pursuing an accelerated <strong>M.S. in Artificial Intelligence</strong> with a concentration in machine learning, finishing in Spring 2029.</p>
-        <p>I'm passionate about applying software and machine learning to biology and neuroscience. Through <strong>co-op experiences</strong> in research labs and software development, I've built cluster job orchestration with automatic failure recovery, automated multi-step molecular simulation pipelines, written agentic AI tools that assemble computational workflows, and shipped backend features in Go on a product team. I prioritize clean, tested, scalable code and thrive working across interdisciplinary teams.</p>
-        <p>I'm currently seeking co-op and internship opportunities for <strong>January – June 2027</strong>, particularly in <strong>software engineering, research engineering, or health tech</strong> where I can contribute to meaningful, innovative work.</p>
+        <p>I'm passionate about applying software and machine learning to biology and neuroscience. Through <strong>co-op experiences</strong> in research labs and software development, I've built cluster job orchestration with automatic failure recovery, automated multi-step molecular simulation pipelines, and written agentic AI tools that assemble computational workflows. I'm now a <strong>technical lead</strong> on a client product team, and I run a production booking site I built for my family's vacation rental. I prioritize clean, tested, scalable code and thrive working across interdisciplinary teams.</p>
+        <p>I'm currently seeking co-op and internship opportunities for <strong>July – December 2027</strong>, particularly in <strong>software engineering, research engineering, or health tech</strong> where I can contribute to meaningful, innovative work.</p>
         <p>Outside of academics, I recharge with yoga, surfing, and walking my dog on the beach.</p>
       </div>
     </section>
@@ -85,6 +85,7 @@
             <li>Spring Boot</li>
             <li>FastAPI</li>
             <li>Flask</li>
+            <li>Node.js / Express</li>
             <li>Huma</li>
             <li>Hono</li>
             <li>React</li>
@@ -99,11 +100,13 @@
           <ul>
             <li>PostgreSQL (pgvector, pg_trgm)</li>
             <li>MySQL</li>
+            <li>SQLite</li>
             <li>Supabase</li>
             <li>Git / GitHub</li>
             <li>pytest</li>
-            <li>Jupyter Notebook</li>
             <li>Sphinx</li>
+            <li>Resend</li>
+            <li>Jupyter Notebook</li>
           </ul>
         </div>
         <div class="skill-group">
@@ -111,6 +114,7 @@
           <ul>
             <li>AWS (ECS, ECR, EC2, RDS, S3)</li>
             <li>Docker</li>
+            <li>Cloudflare</li>
             <li>Terraform</li>
             <li>GitHub Actions</li>
             <li>SLURM</li>
@@ -129,16 +133,21 @@
             <div class="exp-badge">Student Org</div>
           </div>
           <div>
-            <div class="exp-title">Software Engineer</div>
+            <div class="exp-title">Technical Lead</div>
             <div class="exp-company">Generate Product Development Studio · Boston, MA</div>
             <div class="exp-desc">
-              <p>Generate is a student organization that builds real software for real clients. I'm building the <strong>Go REST API with Huma and React frontend</strong> for a college admissions platform for Inspirate Consulting that replaces email-based coordination between students and counselors. Team of 5 engineers, 2 tech leads and 4 designers.</p>
+              <p>Generate is a student organization that builds real software for real clients, taking on a new client project each semester.</p>
+              <p><strong>Technical Lead</strong> · December 2026 – Present</p>
               <ul>
-                <li>Implemented <strong>typo-tolerant fuzzy college search</strong> with PostgreSQL <strong>pg_trgm</strong></li>
+                <li>Lead a <strong>5-engineer team</strong> alongside a co-tech lead, design lead, and project lead; recruit and interview new engineers</li>
+                <li>Co-design the <strong>system architecture</strong> from client requirements, then scope tickets, review PRs, and oversee deployment</li>
+              </ul>
+              <p><strong>Software Engineer</strong> · September – December 2026</p>
+              <ul>
+                <li>Built the <strong>Go REST API with Huma</strong> and the <strong>React</strong> frontend for Inspirate Consulting's college admissions platform, replacing email-based coordination between students and counselors</li>
                 <li>Wrote the <strong>RAG backend</strong> for a co-built <strong>Gemini</strong> assistant that summarizes past tasks and messages: <strong>Qwen3-Embedding-0.6B</strong> vectors are generated in a feature-flagged <strong>Supabase Edge Function</strong> and stored in a join table, and a retrieval workflow embeds each user prompt and returns the 10 most relevant items by <strong>pgvector cosine similarity</strong></li>
-                <li>Developed application tracking, college ranking with input validation, and <strong>role-based</strong> student and counselor views</li>
+                <li>Implemented <strong>typo-tolerant fuzzy college search</strong> with PostgreSQL <strong>pg_trgm</strong>, plus application tracking and <strong>role-based</strong> student and counselor views</li>
                 <li>Built video upload and delivery for learning content in <strong>Go</strong>, storing media in <strong>AWS S3</strong> using the <strong>AWS SDK for Go</strong></li>
-                <li>Ship every feature through pull request review by the tech leads</li>
               </ul>
             </div>
             <div class="exp-tags">
@@ -165,7 +174,7 @@
               <ul>
                 <li>Built an <strong>end-to-end molecular imprinting simulation pipeline</strong> (polymer crosslinking, template removal, catalytic substitution, multi-ligand docking, QM/MM analysis) with GROMACS, Packmol and ORCA</li>
                 <li>Authored a package automating <strong>active-space selection</strong> for upcoming <strong>OpenMolcas</strong> integration, implementing 8 postdoc-designed protocols as interchangeable strategies (<strong>Strategy pattern</strong>) that can run in any combination</li>
-                <li>Engineered a <strong>SLURM + Dask job manager</strong> that runs as many simulations in parallel as the cluster allows, <strong>detects failures, restarts jobs</strong> and submits each next step automatically, replacing <strong>manual tracking of 24+ hour jobs</strong></li>
+                <li>Engineered a <strong>SLURM + Dask job manager</strong> that runs as many simulations in parallel as the cluster allows, <strong>detects failures, restarts jobs</strong> and submits each next step automatically, replacing <strong>manual per-step runs of 24+ hour jobs</strong></li>
                 <li>Developed an <strong>agentic AI tool</strong> (OpenAI API) that selects and sequences GROMACS and ORCA tools to assemble multi-step workflows from a researcher's goal</li>
                 <li>Wrote <strong>pytest</strong> suites run automatically in <strong>GitHub Actions CI</strong>, and documented the automation workflow with <strong>Sphinx</strong></li>
               </ul>
@@ -212,33 +221,31 @@
       <h2 class="section-label">Projects</h2>
       <div class="proj-list">
 
-        <a class="proj-item" href="https://github.com/mwanta/whats-for-dinner">
+        <div class="proj-item">
           <div class="proj-img">
-            <img src="images/whats_for_dinner.png" alt="What's for Dinner">
+            <img src="images/ocean_shire.png" alt="The Ocean Shire booking site">
           </div>
           <div>
-            <div class="proj-title">What's for Dinner
-              <svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
-            </div>
+            <div class="proj-title">The Ocean Shire</div>
             <div class="proj-desc">
-              <p>Full-stack mobile meal planner helping plant-based users meet daily targets for all 9 essential amino acids.</p>
+              <p>A <strong>production</strong> direct-booking site I built and run for my family's vacation rental, alongside its Airbnb and Vrbo listings.</p>
               <ul>
-                <li><strong>Hono/TypeScript REST backend</strong> with a class-based service layer and <strong>shared types</strong> between frontend and backend; Supabase with pgvector; JWT auth</li>
-                <li><strong>Expo / React Native</strong> onboarding that captures diet, deficiencies, cooking constraints and food preferences</li>
-                <li><span class="desc-label">In progress</span> Groq-powered <strong>agentic recommendation engine with tool use</strong>, real-time SSE streaming, injury-aware workout scheduling, and a FastAPI <strong>contextual bandit</strong> sidecar that adapts recommendations over time</li>
+                <li>Prevents double bookings across 3 channels with <strong>two-way iCal sync</strong>, blocking approvals when calendar data is stale</li>
+                <li>Makes <strong>Resend</strong> email reliable with a <strong>transactional outbox</strong>, backoff retries, and duplicate-send protection</li>
+                <li>Secures the admin dashboard with <strong>Cloudflare Access</strong> SSO, verifying its <strong>JWTs</strong> server-side so bypassing it fails</li>
               </ul>
+              <p class="proj-links" style="margin-top:0.5rem;font-size:0.84rem;font-weight:600;"><a href="https://www.oceanshireri.com" style="color:var(--accent);text-decoration:none;">Live site ↗</a><span style="color:var(--muted);margin:0 0.5rem;">·</span><a href="https://github.com/mwanta/rental_website" style="color:var(--accent);text-decoration:none;">Code ↗</a></p>
             </div>
             <div class="proj-tags">
-              <span class="tag">TypeScript</span>
-              <span class="tag">React Native</span>
-              <span class="tag">Expo</span>
-              <span class="tag">Hono</span>
-              <span class="tag">FastAPI</span>
-              <span class="tag">PostgreSQL</span>
-              <span class="tag">Supabase</span>
+              <span class="tag">Node.js</span>
+              <span class="tag">Express</span>
+              <span class="tag">SQLite</span>
+              <span class="tag">Docker</span>
+              <span class="tag">Cloudflare</span>
+              <span class="tag">Resend</span>
             </div>
           </div>
-        </a>
+        </div>
 
         <a class="proj-item" href="https://github.com/mwanta/protein-dashboard">
           <div class="proj-img">
@@ -273,6 +280,33 @@
           </div>
         </a>
 
+        <a class="proj-item" href="https://github.com/mwanta/whats-for-dinner">
+          <div class="proj-img">
+            <img src="images/whats_for_dinner.png" alt="What's for Dinner">
+          </div>
+          <div>
+            <div class="proj-title">What's for Dinner
+              <svg viewBox="0 0 24 24"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+            </div>
+            <div class="proj-desc">
+              <p>Full-stack mobile meal planner helping plant-based users meet daily targets for all 9 essential amino acids.</p>
+              <ul>
+                <li><strong>Hono/TypeScript REST backend</strong> with a class-based service layer and <strong>shared types</strong> between frontend and backend; Supabase with pgvector; JWT auth</li>
+                <li><strong>Expo / React Native</strong> onboarding that captures diet, deficiencies, cooking constraints and food preferences</li>
+                <li><span class="desc-label">In progress</span> Groq-powered <strong>agentic planning with tool use</strong>, real-time SSE streaming, and injury-aware workout scheduling</li>
+              </ul>
+            </div>
+            <div class="proj-tags">
+              <span class="tag">TypeScript</span>
+              <span class="tag">React Native</span>
+              <span class="tag">Expo</span>
+              <span class="tag">Hono</span>
+              <span class="tag">PostgreSQL</span>
+              <span class="tag">Supabase</span>
+            </div>
+          </div>
+        </a>
+
         <div class="proj-item">
           <div class="proj-img">
             <img src="images/sanguine.png" alt="Sanguine">
@@ -302,7 +336,7 @@
       <h2 class="section-label">Get in touch</h2>
       <div class="contact-grid">
         <div>
-          <p class="contact-intro">I'm actively looking for co-op and internship opportunities for January – June 2027. Whether you have a role in mind, want to collaborate, or just want to connect, feel free to reach out.</p>
+          <p class="contact-intro">I'm actively looking for co-op and internship opportunities for July – December 2027. Whether you have a role in mind, want to collaborate, or just want to connect, feel free to reach out.</p>
           <a class="contact-email" href="mailto:mewanta@icloud.com">mewanta@icloud.com</a>
         </div>
         <form class="contact-form" id="contact-form">
